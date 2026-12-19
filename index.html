@@ -8,8 +8,9 @@
 :root{--bg:#eceff4;--card:#fff;--ink:#14213d;--mute:#5b6577;--line:#d3d9e4;--blue:#12307a;--only:#d9480f;--buy:#c08a00;--wait:#1b7f5c;--low:#7b8494}
 @media (prefers-color-scheme:dark){:root{--bg:#101725;--card:#18233a;--ink:#e8edf7;--mute:#9aa7bf;--line:#2a3856;--blue:#8fb0ff;--only:#ff8a4c;--buy:#f0c040;--wait:#4cc89a;--low:#98a3b8}}
 *{box-sizing:border-box}
+html{font-size:110%;scroll-behavior:smooth}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;padding:0 clamp(14px,4vw,40px) 60px}
+body{background:var(--bg);color:var(--ink);font:1rem/1.5 "Segoe UI",system-ui,sans-serif;max-width:1100px;margin-inline:auto;padding:0 clamp(14px,4vw,40px) 60px}
 h1{font:800 clamp(2rem,6vw,3.6rem)/1 "Arial Narrow","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;margin:28px 0 10px;color:var(--blue)}
 header p{max-width:62ch;margin:0 0 6px;color:var(--mute)}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin:16px 0 8px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
@@ -22,10 +23,10 @@ button.chip,select,input[type=search],input[type=text]{font:inherit;font-size:.9
 button.chip{cursor:pointer}
 button.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg);font-weight:600}
 :focus-visible{outline:3px solid var(--only);outline-offset:2px}
-section{margin-top:30px}
+section{margin-top:30px;scroll-margin-top:9rem}
 section h2{font:700 1.4rem/1.2 "Arial Narrow",Arial,sans-serif;margin:0 0 2px;padding-left:12px;border-left:6px solid var(--c)}
 section>p{margin:0 0 14px 18px;color:var(--mute);font-size:.92rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:4px 14px 4px 14px;overflow:hidden;display:flex;flex-direction:column}
 .cover{aspect-ratio:4/3;position:relative;display:grid;place-items:center;background:linear-gradient(135deg,hsl(var(--h) 45% 32%),hsl(calc(var(--h) + 40) 50% 18%));color:#fff;font:800 2.6rem "Arial Narrow",Arial,sans-serif;overflow:hidden}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
