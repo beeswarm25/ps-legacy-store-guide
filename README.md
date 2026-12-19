@@ -4,7 +4,7 @@ PS3, Vita and PSP store guide
 
 A one-page guide to what's worth buying before Sony closes the PS3 and Vita stores in July 2027. Games are sorted by how urgent they are to buy, based on whether they're available anywhere else (the PS4/PS5 store or PS Plus Premium).
 
-Live site: https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+Live site: https://beeswarm25.github.io/ps-legacy-store-guide/
 
 What's on the site
 Filter by PSP, Vita or PS3, by priority, and by PS Plus Premium status, or search by name.
