@@ -1,0 +1,1 @@
+# ps-legacy-store-guide
